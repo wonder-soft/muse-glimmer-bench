@@ -1,0 +1,29 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "glimmer-local": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Muse Glimmer 30B (local llama.cpp)",
+      "options": {
+        "baseURL": "http://127.0.0.1:8080/v1",
+        "apiKey": "{env:LLAMA_API_KEY}"
+      },
+      "models": {
+        "muse-glimmer-30B": {
+          "name": "Muse-Glimmer-30B kquant-dynamic",
+          "tools": true,
+          "reasoning": true,
+          "limit": {
+            "context": 131072,
+            "output": 24000
+          },
+          "options": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 64
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+# Host-specific config (paths, ports, tokens). Only the example is committed.
+serving/llama_env.sh
+
+# Local OpenCode config
+opencode/opencode.json
+
+# Weights. Never commit these — the smallest is 16.8 GB.
+*.gguf
+*.safetensors
+
+.DS_Store
+__pycache__/
+*.pyc
+
+# Bench build artefacts and raw logs
+results/**/target/
+results/**/.scala-build/
+results/**/.bsp/
+results/**/.metals/
+results/**/.bloop/
+results/**/__pycache__/
+results/**/.pytest_cache/
+results/**/Cargo.lock
+results/**/task_api
+results/**/*.log
+results/*.log
+results/ctx_sweep/
+results/throughput/
+results/repeat-*/
+results/variants-*/
+results/agent/
+
+# Generated sample code: keep sources, drop build output
+output/**/target/
+output/**/.bsp/
+output/**/.scala-build/
+output/**/.metals/
+output/**/.bloop/
